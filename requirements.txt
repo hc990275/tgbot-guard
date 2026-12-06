@@ -1,0 +1,5 @@
+# Runtime and regression-test dependencies; install only into the project venv.
+aiohttp==3.14.5
+httpx==0.28.1
+python-telegram-bot==22.8
+-r requirements-rules.txt

@@ -1,0 +1,2 @@
+# Bounded execution for administrator-editable regular expressions.
+regex==2026.11.15
